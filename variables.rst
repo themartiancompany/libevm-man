@@ -1,4 +1,28 @@
 .. |version| replace:: insert.version.here
+.. _libevm:
+     insert.domain-here/libevm.html
+.. _libevm:
+     insert.domain-here/libevm.html
+.. |libevm-requirements| replace **libevm-requirements**
+.. _libevm-requirements:
+     insert.domain-here/libevm-requirements.html
+.. |evm-wallet| replace **evm-wallet**
+.. _evm-wallet:
+     https://themartiancompany.github.io/evm-wallet-man/evm-wallet.html
+.. |evm-chains-info| replace **evm-chains-info**
+.. _evm-chains-info:
+     https://themartiancompany.github.io/evm-chains-info-man/evm-chains-info.html
+.. |evm-contract-call| replace **evm-contract-call**
+.. _evm-contract-call:
+     https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+.. _Library documentation:
+     https://themartiancompany.github.io/libevm-docs
+.. _LibEVM Github git source code repository:
+     https://github.com/themartiancompany/libevm
+.. _Documentation authors:
+     insert.domain-here/libevm.html
+
+
 .. _Crash Bash:
      https://github.com/themartiancompany/crash-bash
 .. _EVM Chains Info:
