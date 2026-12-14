@@ -15,6 +15,8 @@
 .. |evm-contract-call| replace **evm-contract-call**
 .. _evm-contract-call:
      https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+.. _Crash Bash library:
+     https://github.com/themartiancompany/crash-bash
 .. _Library documentation:
      https://themartiancompany.github.io/libevm-docs
 .. _LibEVM Github git source code repository:
@@ -23,10 +25,6 @@
      insert.domain-here/libevm.html
 
 
-.. _Crash Bash:
-     https://github.com/themartiancompany/crash-bash
-.. _EVM Chains Info:
-     https://github.com/themartiancompany/evm-chains-info
 .. _EVM Chains Explorers:
      https://github.com/themartiancompany/evm-chains-explorers
 .. _EVM Contracts Tools:
