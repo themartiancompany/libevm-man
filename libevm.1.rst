@@ -271,28 +271,39 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* libevm-js
-* evm-chains-explorers
-* evm-chains-info
-* evm-contract-call
-* evm-contract-deployment-address
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contract-deployments-dir
-* evm-deployer
-* evm-make
-* evm-wallet
-* solidity-compiler
+:man:`libevm-js`
+
+:man:`evm-chains-explorers`
+
+:man:`evm-chains-info`
+
+:man:`evm-contract-call`
+
+:man:`evm-contract-deployment-address`
+
+:man:`evm-contract-deployment-networks`
+
+:man:`evm-contract-deployment-versions`
+
+:man:`evm-contract-deployments-dir`
+
+:man:`evm-deployer`
+
+:man:`evm-make`
+
+:man:`evm-wallet`
+
+:man:`solidity-compiler`
 
 
 External Resources
 ===================
 
-.. [1]  `Crash Bash`_
-.. [2]  `EVM Chains Info`_
-.. [3]  `EVM Chains Explorers`_
+.. [1]  `Crash Bash library`_
+.. [2]  |evm-chains-info|_
+.. [3]  |evm-chains-explorers|_
 .. [4]  `EVM Contracts Tools`_
-.. [5]  `EVM Wallet`_
+.. [5]  |evm-wallet|_
 .. [6]  `Solidity Compiler`_
 .. [7]  `EVM Make`_
 .. [8]  `Ethereum Virtual Machine File System`_
