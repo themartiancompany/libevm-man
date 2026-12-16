@@ -29,9 +29,10 @@
      https://themartiancompany.github.io/libevm-docs
 .. _LibEVM Github git source code repository:
      https://github.com/themartiancompany/libevm
+.. _LibEVM.js Github git source code repository:
+     https://github.com/themartiancompany/libevm.js
 .. _Documentation authors:
      insert.domain-here/libevm.html
-
 .. _Solidity Compiler:
      https://github.com/themartiancompany/solidity-compiler
 .. _EVM Make: 
