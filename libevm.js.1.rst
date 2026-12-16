@@ -104,11 +104,11 @@ See also
 External Resources
 ===================
 
-.. [1]  `Crash Bash`_
-.. [2]  `EVM Chains Info`_
-.. [3]  `EVM Chains Explorers`_
+.. [1]  `Crash Bash library`_
+.. [2]  |evm-chains-info|_
+.. [3]  |evm-chains-explorers|_
 .. [4]  `EVM Contracts Tools`_
-.. [5]  `EVM Wallet`_
+.. [5]  |evm-wallet|_
 .. [6]  `Solidity Compiler`_
 .. [7]  `EVM Make`_
 .. [8]  `Ethereum Virtual Machine File System`_
