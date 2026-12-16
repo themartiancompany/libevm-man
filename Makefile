@@ -27,6 +27,7 @@
 SHELL ?= bash
 _PROJECT_NPM=libevm
 _PROJECT=$(_PROJECT_NPM).js
+_VERSION=0.0.64
 _DATA_TYPE ?= man
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
@@ -182,6 +183,10 @@ build-man-html:
 
 	make \
 	  build-man; \
+	sed \
+	  "s/insert.version.here/$(_VERSION)/g" \
+	  "index.variables.rst" > \
+	  "build/index.variables.rst"; \
 	cp \
 	  -v \
 	  "index.rst" \
@@ -203,6 +208,10 @@ build-man-html:
 	    "$${_file}"; \
 	done; \
 	for _file in "build/"*".rst"; do \
+	  sed \
+	    "s|insert.version.here|$(_VERSION)|g" \
+	    -i \
+	    "$${_file}"; \
 	  sed \
 	    "s|insert.domain.here|$${_HTTP_URL}|g" \
 	    -i \
