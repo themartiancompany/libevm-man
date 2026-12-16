@@ -77,7 +77,7 @@ build-gh-pages:
 	      "gh-pages" || \
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-man" \
+	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT_NPM)-man" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
@@ -88,7 +88,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin-$(_GITHUB_NS)" \
-	      "github:$(_GITHUB_NS)/$(_PROJECT)-man" || \
+	      "github:$(_GITHUB_NS)/$(_PROJECT_NPM)-man" || \
 	true; \
 	git \
 	  -C \
