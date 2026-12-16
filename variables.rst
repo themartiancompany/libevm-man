@@ -3,22 +3,22 @@
      insert.domain-here/libevm.html
 .. _libevm:
      insert.domain-here/libevm.html
-.. |libevm-requirements| replace **libevm-requirements**
+.. |libevm-requirements| replace:: **libevm-requirements**
 .. _libevm-requirements:
      insert.domain-here/libevm-requirements.html
-.. |evm-wallet| replace **evm-wallet**
+.. |evm-wallet| replace:: **evm-wallet**
 .. _evm-wallet:
      https://themartiancompany.github.io/evm-wallet-man/evm-wallet.html
-.. |evm-chains-info| replace **evm-chains-info**
+.. |evm-chains-info| replace:: **evm-chains-info**
 .. _evm-chains-info:
      https://themartiancompany.github.io/evm-chains-info-man/evm-chains-info.html
-.. |evm-contract-call| replace **evm-contract-call**
+.. |evm-contract-call| replace:: **evm-contract-call**
 .. _evm-contract-call:
      https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
-.. |evm-chains-explorers| replace **evm-chains-explorers**
+.. |evm-chains-explorers| replace:: **evm-chains-explorers**
 .. _evm-chains-explorers:
      https://themartiancompany.github.io/evm-chains-explorers-man/evm-chains-explorers.html
-.. |solidity-compiler| replace **solidity-compiler**
+.. |solidity-compiler| replace:: **solidity-compiler**
 .. _solidity-compiler:
      https://github.com/themartiancompany/solidity-compiler
 .. _EVM Contracts Tools:
