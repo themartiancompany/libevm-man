@@ -1,8 +1,8 @@
 .. |version| replace:: insert.version.here
 .. _libevm:
      insert.domain-here/libevm.html
-.. _libevm:
-     insert.domain-here/libevm.html
+.. _libevm.js:
+     insert.domain-here/libevm.js.html
 .. |libevm-requirements| replace:: **libevm-requirements**
 .. _libevm-requirements:
      insert.domain-here/libevm-requirements.html
