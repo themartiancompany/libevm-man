@@ -15,6 +15,14 @@
 .. |evm-contract-call| replace **evm-contract-call**
 .. _evm-contract-call:
      https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+.. |evm-chains-explorers| replace **evm-chains-explorers**
+.. _evm-chains-explorers:
+     https://themartiancompany.github.io/evm-chains-explorers-man/evm-chains-explorers.html
+.. |solidity-compiler| replace **solidity-compiler**
+.. _solidity-compiler:
+     https://github.com/themartiancompany/solidity-compiler
+.. _EVM Contracts Tools:
+     https://github.com/themartiancompany/evm-contract-tools
 .. _Crash Bash library:
      https://github.com/themartiancompany/crash-bash
 .. _Library documentation:
@@ -24,13 +32,6 @@
 .. _Documentation authors:
      insert.domain-here/libevm.html
 
-
-.. _EVM Chains Explorers:
-     https://github.com/themartiancompany/evm-chains-explorers
-.. _EVM Contracts Tools:
-     https://github.com/themartiancompany/evm-contract-tools
-.. _EVM Wallet:
-     https://github.com/themartiancompany/evm-wallet
 .. _Solidity Compiler:
      https://github.com/themartiancompany/solidity-compiler
 .. _EVM Make: 
