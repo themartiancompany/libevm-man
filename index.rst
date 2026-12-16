@@ -50,7 +50,7 @@ LibEVM Library manual pages
         implementation of the library, including examples.
 
 
-.. [2]  |libevm-requirements|_
+.. [3]  |libevm-requirements|_
 
         Command-line program to check whether the library is correctly
         installed and configured.
@@ -59,28 +59,28 @@ LibEVM Library manual pages
 See also
 ============
 
-.. [3]  |evm-chains-info|_
+.. [4]  |evm-chains-info|_
 
         Program used by the library to parse user networks input and
         retrieve information about the target networks.
 
 
-.. [4]  |evm-contract-call|_
+.. [5]  |evm-contract-call|_
 
         EVM Toolchain contract caller, used to interact
         with Ethereum smart contracts.
 
 
-.. [5]  `Library documentation`_
+.. [6]  `Library documentation`_
 
         The full LibEVM library documentation.
 
 
-.. [6]  `LibEVM Github git source code repository`_
+.. [7]  `LibEVM Github git source code repository`_
 
-.. [7]  `LibEVM.js Github git source code repository`_
+.. [8]  `LibEVM.js Github git source code repository`_
 
-.. [8]  `Documentation authors`_
+.. [9]  `Documentation authors`_
 
 
 Bugs
