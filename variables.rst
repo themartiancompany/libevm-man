@@ -22,11 +22,11 @@
 .. _solidity-compiler:
      https://github.com/themartiancompany/solidity-compiler
 .. _EVM Contracts Tools:
-     https://github.com/themartiancompany/evm-contract-tools
+     evm-contracts-tools.humaninstrumentalitproject.org
 .. _Crash Bash library:
      https://github.com/themartiancompany/crash-bash
 .. _Library documentation:
-     https://themartiancompany.github.io/libevm-docs
+     https://libevm.docs.humaninstrumentalityproject.org
 .. _LibEVM Github git source code repository:
      https://github.com/themartiancompany/libevm
 .. _LibEVM.js Github git source code repository:
@@ -40,7 +40,7 @@
 .. _Ethereum Virtual Machine File System:
      https://github.com/themartiancompany/evmfs
 .. _Ur:
-     https://github.com/themartiancompany/ur
+     https://ur.humaninstrumentalityproject.org
 .. _Pub:
      https://github.com/themartiancompany/pub
 .. _Aspe:
