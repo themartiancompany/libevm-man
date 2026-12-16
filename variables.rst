@@ -1,1 +1,39 @@
 .. |version| replace:: insert.version.here
+.. _libevm:
+     insert.domain.here/libevm.html
+.. _libevm-requirements:
+     insert.domain.here/libevm-requirements.html
+.. _evm-wallet:
+     https://themartiancompany.github.io/evm-wallet-man/evm-wallet.html
+.. _evm-chains-info:
+     https://themartiancompany.github.io/evm-chains-info-man/evm-chains-info.html
+.. _evm-contract-call:
+     https://themartiancompany.github.io/evm-contracts-tools-man/evm-contract-call.html
+.. _evm-chains-explorers:
+     https://themartiancompany.github.io/evm-chains-explorers-man/evm-chains-explorers.html
+.. _solidity-compiler:
+     https://github.com/themartiancompany/solidity-compiler
+.. _EVM Contracts Tools:
+     https://github.com/themartiancompany/evm-contract-tools
+.. _Crash Bash library:
+     https://github.com/themartiancompany/crash-bash
+.. _Library documentation:
+     https://themartiancompany.github.io/libevm-docs
+.. _LibEVM Github git source code repository:
+     https://github.com/themartiancompany/libevm
+.. _Documentation authors:
+     insert.domain-here/libevm.html
+.. _Solidity Compiler:
+     https://github.com/themartiancompany/solidity-compiler
+.. _EVM Make: 
+     https://github.com/themartiancompany
+.. _Ethereum Virtual Machine File System:
+     https://github.com/themartiancompany/evmfs
+.. _Ur:
+     https://github.com/themartiancompany/ur
+.. _Pub:
+     https://github.com/themartiancompany/pub
+.. _Aspe:
+     https://github.com/themartiancompany/aspe
+.. _EVM OpenPGP Key Server:
+     https://github.com/themartiancompany/evm-openpgp-keyserver
