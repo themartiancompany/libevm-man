@@ -116,6 +116,7 @@ build-man:
 	  "build"
 	cp \
 	  $(MAN_FILES) \
+	  AUTHORS.rst \
 	  "build"; \
 	sed \
 	  "s/insert.version.here/$(_VERSION)/g" \
