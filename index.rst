@@ -31,7 +31,7 @@
 LibEVM Library manual pages
 ==============================================================================
 
-.. image:: https://raw.githubusercontent.com/themartiancompany/libevm-data/dc70ed554eac6b9d5f0f7cff91b323c137dc1d72/libevm.png"
+.. image:: https://libevm.data.humaninstrumentalityproject.org/libevm.png
 
    :alt: LibEVM logo
    :width: 500px
