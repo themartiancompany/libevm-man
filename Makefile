@@ -66,7 +66,7 @@ all: build-man
 
 install: install-doc install-man
 
-build-gh-pages:
+gh-pages:
 
 	make \
 	  build-man-html
@@ -77,7 +77,7 @@ build-gh-pages:
 	      "gh-pages" || \
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT_NPM)-man" \
+	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT_NPM)-$(_DATA_TYPE)" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
@@ -88,7 +88,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin-$(_GITHUB_NS)" \
-	      "github:$(_GITHUB_NS)/$(_PROJECT_NPM)-man" || \
+	      "github:$(_GITHUB_NS)/$(_PROJECT_NPM)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
@@ -194,6 +194,8 @@ build-man-html:
 	  *".html" \
 	  *".css" \
 	  "build"; \
+	_HTTP_URL="$(_HTTP_URL)"; \
+	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
 	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
 	  _DATA_HTTP_URL="$(_GHPAGES_DATA_HTTP_URL)"; \
@@ -373,7 +375,7 @@ publish: publish-gh-pages
 publish-gh-pages:
 
 	make \
-	  "build-gh-pages"; \
+	  "gh-pages"; \
 	cd \
 	  "build"; \
 	git \
